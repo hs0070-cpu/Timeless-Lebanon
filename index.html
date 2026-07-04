@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Watch House Lebanon | New, Used & Vintage Watches</title>
+    <meta name="description" content="Premium new, used, and vintage watches in Lebanon." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="signup-overlay" id="signupOverlay">
+      <div class="signup-card">
+        <p class="eyebrow">Access required</p>
+        <h2>Sign up to enter Watch House Lebanon</h2>
+        <p>Enter your name and phone number to continue to the marketplace.</p>
+        <form id="signupForm" class="signup-form">
+          <input type="text" id="signupName" name="name" placeholder="Your full name" required />
+          <input type="tel" id="signupPhone" name="phone" placeholder="Phone number" required />
+          <button type="submit" class="btn btn-primary">Enter site</button>
+        </form>
+        <p id="signupMessage" class="signup-message"></p>
+      </div>
+    </div>
+
+    <div class="site-shell" id="siteShell">
+      <header class="hero">
+      <nav class="nav container">
+        <a href="#" class="brand">Watch House Lebanon</a>
+        <div class="nav-links">
+          <a href="#collections">Collections</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">Luxury timepieces, made easy</p>
+          <h1>Find your next watch in Lebanon.</h1>
+          <p class="hero-text">New, used, and vintage watches curated for collectors and everyday style.</p>
+          <div class="hero-actions">
+            <a href="#collections" class="btn btn-primary">Shop Now</a>
+            <a href="#contact" class="btn btn-secondary">Book a Visit</a>
+          </div>
+          <ul class="hero-badges">
+            <li>Certified quality</li>
+            <li>Fast delivery in Lebanon</li>
+            <li>Flexible buying options</li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <div class="watch-face"></div>
+          <h3>Featured Piece</h3>
+          <p>Automatic Stainless Steel Watch</p>
+          <strong>From $890</strong>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="collections" class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Our collections</p>
+          <h2>Choose the style that fits your story.</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>New Watches</h3>
+            <p>Modern designs with warranty for daily wear and special occasions.</p>
+            <a href="#contact">Inquire now</a>
+          </article>
+          <article class="card">
+            <h3>Used Watches</h3>
+            <p>Well-kept pre-owned pieces with great value and timeless appeal.</p>
+            <a href="#contact">View options</a>
+          </article>
+          <article class="card">
+            <h3>Vintage Watches</h3>
+            <p>Rare finds with heritage, character, and craftsmanship.</p>
+            <a href="#contact">Explore vintage</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section alt-section">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">Why collectors choose us</p>
+            <h2>Trusted watch sourcing with a personal touch.</h2>
+            <p>We help clients in Lebanon discover watches that balance quality, design, and value.</p>
+          </div>
+          <div class="info-box">
+            <h3>What you get</h3>
+            <ul>
+              <li>Detailed condition reports</li>
+              <li>Expert guidance on brands and models</li>
+              <li>Flexible payment and pickup options</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Popular picks</p>
+          <h2>Some of our latest arrivals.</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-visual gold"></div>
+            <h3>Rolex-inspired Luxury</h3>
+            <p>Swiss movement • Premium steel bracelet</p>
+            <span>$1,250</span>
+          </article>
+          <article class="product-card">
+            <div class="product-visual silver"></div>
+            <h3>Vintage Dress Watch</h3>
+            <p>Classic leather strap • Minimalist dial</p>
+            <span>$690</span>
+          </article>
+          <article class="product-card">
+            <div class="product-visual black"></div>
+            <h3>Modern Chronograph</h3>
+            <p>Sporty design • Water-resistant</p>
+            <span>$840</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="listings">
+        <div class="section-heading">
+          <p class="eyebrow">Post a watch</p>
+          <h2>Use these sections to list watches for sale.</h2>
+        </div>
+        <div class="listing-grid">
+          <article class="listing-card">
+            <h3>New Watches</h3>
+            <p>Perfect for brand-new pieces with warranty, box, and papers.</p>
+            <ul>
+              <li>Brand</li>
+              <li>Model</li>
+              <li>Price</li>
+              <li>Condition</li>
+            </ul>
+            <a href="#contact">List a new watch</a>
+          </article>
+          <article class="listing-card">
+            <h3>Used Watches</h3>
+            <p>Great for pre-owned watches that are working well and ready to sell.</p>
+            <ul>
+              <li>Age</li>
+              <li>Service history</li>
+              <li>Original strap</li>
+              <li>Asking price</li>
+            </ul>
+            <a href="#contact">List a used watch</a>
+          </article>
+          <article class="listing-card">
+            <h3>Vintage Watches</h3>
+            <p>Ideal for rare, collectible, and heritage timepieces.</p>
+            <ul>
+              <li>Year</li>
+              <li>Movement type</li>
+              <li>Serial number</li>
+              <li>Story / details</li>
+            </ul>
+            <a href="#contact">List a vintage watch</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div class="container footer-content">
+        <div>
+          <h3>Watch House Lebanon</h3>
+          <p>New, used, and vintage watches for Beirut and all of Lebanon.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p><a href="https://wa.me/96171217207" target="_blank" rel="noopener noreferrer">WhatsApp: +961 71 217 207</a></p>
+          <p>Email: hello@timelesslebanon.com</p>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    </div>
+  </body>
+</html>

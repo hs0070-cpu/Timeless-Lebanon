@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded', ()=>{ const footer=document.querySelector('.footer-content p'); if(footer){ footer.innerHTML += ` <br />© ${new Date().getFullYear()} Timeless Lebanon`; } });
